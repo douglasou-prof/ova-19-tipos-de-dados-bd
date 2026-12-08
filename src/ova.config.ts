@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Compreender armazenamento, precisão e validação.",
     "Documentar a estrutura de uma tabela.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
